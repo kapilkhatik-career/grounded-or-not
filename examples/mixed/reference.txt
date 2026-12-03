@@ -1,0 +1,2 @@
+Guests can cancel a desk reservation up to 24 hours before it starts.
+Approved refunds go back to the original payment method.
